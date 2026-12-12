@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Bangers&display=swap');
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:#111;font-family:'Patrick Hand',cursive}
+#juego{position:relative;height:100%;max-width:1100px;margin:auto;overflow:hidden;user-select:none}
+#escena{position:absolute;inset:0}
+#fondo{position:absolute;inset:0;background:#333 center/cover no-repeat;transition:filter 1.2s}
+/* Plano medio largo: personaje grande, recortado por abajo (aprox. a la altura de las rodillas) */
+.pj{position:absolute;bottom:-32%;height:122%;transition:opacity .3s}
+.pj img{height:100%;width:auto;display:block}
+#izq{left:2%}
+#der{right:2%}
+@media (max-aspect-ratio:3/4){.pj{bottom:-18%;height:92%}}
+#der img{transform:scaleX(-1)}
+.pj.n img{filter:grayscale(1) brightness(.7)}
+.pj.m img{filter:saturate(1.25) drop-shadow(0 0 14px #fde68a)}
+.pj.apagado{opacity:.5}
+#portada{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:rgba(10,12,20,.8);color:#fff;text-align:center;padding:20px}
+#portada[hidden]{display:none}
+#portada h1{font:clamp(34px,7vw,64px)/1.05 'Bangers';letter-spacing:2px}
+#portada p{font-size:22px;opacity:.85}
+#btnInicio{font:28px 'Bangers';letter-spacing:2px;padding:10px 34px;border:3px solid #fff;border-radius:14px;background:#f59e0b;color:#111;cursor:pointer}
+#btnInicio:focus-visible,#btnMute:focus-visible,#btnSig:focus-visible{outline:3px solid #111;outline-offset:3px}
+#caja{position:absolute;left:9%;right:9%;bottom:3%;background:rgba(255,255,255,.25);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);border:2px solid rgba(0,0,0,.6);border-radius:18px;padding:24px 22px 50px}
+#caja[hidden],#barra[hidden]{display:none}
+#nombre{position:absolute;top:-18px;left:24px;background:#f59e0b;border:3px solid #111;border-radius:10px;padding:0 16px;font:22px 'Bangers';letter-spacing:1.5px}
+#nombre:empty{display:none}
+#texto{font-size:clamp(20px,3.4vw,30px);line-height:1.25;font-style:italic;text-align:center;color:#111}
+#texto.narra{color:#444}
+#btnSig{position:absolute;right:14px;bottom:10px;font:20px 'Bangers';letter-spacing:1.5px;padding:4px 18px;border:2px solid #111;border-radius:10px;background:#f59e0b;color:#111;cursor:pointer}
+#btnSig:hover{background:#fbbf24}
+#barra{position:absolute;top:10px;left:12px;right:12px;display:flex;justify-content:space-between;align-items:center;color:#fff;text-shadow:0 1px 3px #000}
+#btnMute{font-size:26px;background:rgba(0,0,0,.45);border:0;border-radius:10px;padding:4px 10px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

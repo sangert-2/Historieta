@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Del Navegante Saturado a mi mejor versión</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="juego" class="inicio">
+  <div id="escena">
+    <div id="fondo"></div>
+    <div id="izq" class="pj"></div>
+    <div id="der" class="pj"></div>
+  </div>
+
+  <section id="portada">
+    <h1>Del Navegante Saturado<br>a mi mejor versión</h1>
+    <p>Reto Personal EAA · Santiago Camayo</p>
+    <button id="btnInicio">Comenzar</button>
+  </section>
+
+  <section id="caja" hidden>
+    <div id="nombre"></div>
+    <p id="texto"></p>
+    <button id="btnSig">Siguiente ▶</button>
+  </section>
+
+  <div id="barra" hidden>
+    <span id="prog"></span>
+    <button id="btnMute" title="Sonido">🔊</button>
+  </div>
+</main>
+<script src="Datos/escenas.js"></script>
+<script src="sketch.js"></script>
+</body>
+</html>
