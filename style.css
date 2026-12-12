@@ -20,7 +20,7 @@ html,body{height:100%;background:#111;font-family:'Patrick Hand',cursive}
 #portada p{font-size:22px;opacity:.85}
 #btnInicio{font:28px 'Bangers';letter-spacing:2px;padding:10px 34px;border:3px solid #fff;border-radius:14px;background:#f59e0b;color:#111;cursor:pointer}
 #btnInicio:focus-visible,#btnMute:focus-visible,#btnSig:focus-visible{outline:3px solid #111;outline-offset:3px}
-#caja{position:absolute;left:9%;right:9%;bottom:3%;background:rgba(255,255,255,.25);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);border:2px solid rgba(0,0,0,.6);border-radius:18px;padding:24px 22px 50px}
+#caja{position:absolute;left:9%;right:9%;bottom:3%;background:rgba(255,255,255,.35);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);border:2px solid rgba(0,0,0,.6);border-radius:18px;padding:24px 22px 50px}
 #caja[hidden],#barra[hidden]{display:none}
 #nombre{position:absolute;top:-18px;left:24px;background:#f59e0b;border:3px solid #111;border-radius:10px;padding:0 16px;font:22px 'Bangers';letter-spacing:1.5px}
 #nombre:empty{display:none}
