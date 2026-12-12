@@ -40,7 +40,7 @@ const ESCENAS = [
 // 7. Lectura y emociones
 {f:'univalle',m:'neutra',c:.75,izq:'s',der:'n',l:[
  ['Navegante Saturado','¿Y de dónde sacas tiempo para leer?','pensativo'],
- ['Santiago','Una hora diaria, por gusto. Leí 1984 y empecé a leer La Casa de los Espíritus.','sonrisa'],
+ ['Santiago','Una hora diaria, por gusto. Leí 1894 y empecé a leer La Casa de los Espíritus.','sonrisa'],
  ['Santiago','Y cuando me estreso,respirar o caminar me ayuda a calmarme.','ojoscerrados']]},
 // 8. Relaciones y autoestima
 {f:'univalle',m:'neutra',c:.85,izq:'s',der:'n',l:[
